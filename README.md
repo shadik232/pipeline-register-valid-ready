@@ -1,1 +1,1 @@
-# pipeline-register-valid-ready
+Single-stage valid/ready pipeline register
